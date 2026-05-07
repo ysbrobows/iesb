@@ -13,7 +13,7 @@ export const USUARIOS: Usuario[] = [
     nome: 'Renan Costa dos Santos',
     dtNascimento: '17/12/1991',
     rg: '2531160',
-    matricula: '2373171005',
+    matricula: '2573171005',
     curso: 'Análise e Desenvolvimento de Sistemas',
     senha: '123456',
     fotoPerfil: 'assets/perfis/renan.jpg',
@@ -25,7 +25,7 @@ export const USUARIOS: Usuario[] = [
     matricula: '2573171006',
     curso: 'Análise e Desenvolvimento de Sistemas',
     senha: '123456',
-    fotoPerfil: 'assets/perfis/eduarda-cristina-coutinho-de-farias.png',
+    fotoPerfil: 'assets/perfis/eduarda.png',
   },
   {
     nome: 'Drielly Costa dos Santos',
@@ -34,6 +34,6 @@ export const USUARIOS: Usuario[] = [
     matricula: '2573171004',
     curso: 'Publicidade e Propaganda',
     senha: '123456',
-    fotoPerfil: 'assets/perfis/drielly-costa-dos-santos.png',
+    fotoPerfil: 'assets/perfis/drielly.jpg',
   },
 ];

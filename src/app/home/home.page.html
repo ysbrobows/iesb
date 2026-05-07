@@ -1,20 +1,58 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
+<ion-content [fullscreen]="true" class="login-screen">
+  <div class="top-area">
+    <div class="logo-box">
+      <img src="assets/images/logo-xl.png" alt="Logo IESB">
+    </div>
+  </div>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <div class="form-area">
+    <h1>Bem-vindo(a) de volta!</h1>
+    <p class="subtitle">Entre na sua conta</p>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <div class="field-group">
+      <label>Matricula*</label>
+      <div class="input-box">
+        <ion-icon name="person" aria-hidden="true"></ion-icon>
+        <input
+          class="login-native-input"
+          type="text"
+          [(ngModel)]="matricula"
+          (ngModelChange)="atualizarCredenciaisSalvas()"
+          placeholder="Digite sua matricula"
+        />
+      </div>
+    </div>
+
+    <div class="field-group">
+      <label>Senha*</label>
+      <div class="input-box">
+        <ion-icon name="lock-closed" aria-hidden="true"></ion-icon>
+        <input
+          class="login-native-input"
+          [type]="mostrarSenha ? 'text' : 'password'"
+          [(ngModel)]="senha"
+          (ngModelChange)="atualizarCredenciaisSalvas()"
+          (keyup.enter)="entrar()"
+          placeholder="Digite sua senha"
+        />
+        <ion-icon
+          [name]="mostrarSenha ? 'eye' : 'eye-off'"
+          aria-hidden="true"
+          (click)="mostrarSenha = !mostrarSenha"
+        ></ion-icon>
+      </div>
+    </div>
+
+    <div class="options-row">
+      <div class="remember" (click)="alternarLembrar()">
+        <span class="check" [class.active]="lembrarCredenciais"></span>
+        <span>Lembrar-me</span>
+      </div>
+      <a routerLink="/redefinir-senha">Esqueci minha senha</a>
+    </div>
+
+    <button class="btn-enter" type="button" (click)="entrar()">ENTRAR</button>
+    <a class="register-link" href="https://www.iesb.br" target="_blank" rel="noopener noreferrer">Ainda nao sou aluno</a>
+    <p class="version">v1.1.0</p>
   </div>
 </ion-content>

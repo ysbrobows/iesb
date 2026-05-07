@@ -7,6 +7,22 @@ const routes: Routes = [
     loadChildren: () => import('./home/home.module').then( m => m.HomePageModule)
   },
   {
+    path: 'redefinir-senha',
+    loadChildren: () => import('./redefinir-senha/redefinir-senha.module').then( m => m.RedefinirSenhaPageModule)
+  },
+  {
+    path: 'aluno-home',
+    loadChildren: () => import('./aluno-home/aluno-home.module').then( m => m.AlunoHomePageModule)
+  },
+  {
+    path: 'notificacoes',
+    loadChildren: () => import('./notificacoes-center/notificacoes-center.module').then( m => m.NotificacoesCenterPageModule)
+  },
+  {
+    path: 'carteirinha-digital',
+    loadChildren: () => import('./carteirinha-digital/carteirinha-digital.module').then( m => m.CarteirinhaDigitalPageModule)
+  },
+  {
     path: '',
     redirectTo: 'home',
     pathMatch: 'full'

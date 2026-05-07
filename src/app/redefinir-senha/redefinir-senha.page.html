@@ -1,0 +1,31 @@
+<ion-content [fullscreen]="true" class="reset-screen">
+  <div class="reset-wrap">
+    <a class="back-link" routerLink="/home" aria-label="Voltar">
+      <ion-icon name="arrow-back-outline" aria-hidden="true"></ion-icon>
+    </a>
+
+    <div class="icon-area">
+      <ion-icon name="lock-closed-outline" aria-hidden="true"></ion-icon>
+    </div>
+
+    <h1>Redefinir Senha</h1>
+    <p class="description">
+      Informe sua matricula para receber um email com instrucoes para redefinir sua senha
+    </p>
+
+    <div class="field-group">
+      <label>Matricula*</label>
+      <div class="input-box">
+        <ion-icon name="person" aria-hidden="true"></ion-icon>
+        <ion-input
+          type="text"
+          [(ngModel)]="matricula"
+          (keyup.enter)="enviarRecuperacao()"
+          placeholder="Digite sua matricula"
+        ></ion-input>
+      </div>
+    </div>
+
+    <button class="btn-send" type="button" (click)="enviarRecuperacao()">ENVIAR</button>
+  </div>
+</ion-content>

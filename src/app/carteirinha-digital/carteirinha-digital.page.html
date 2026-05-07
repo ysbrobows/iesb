@@ -1,0 +1,71 @@
+<ion-content [fullscreen]="true" class="carteirinha-screen">
+  <div class="top-bar">
+    <button type="button" class="back-btn" routerLink="/aluno-home" aria-label="Voltar">
+      <ion-icon name="arrow-back-outline" aria-hidden="true"></ion-icon>
+    </button>
+    <h1>Carteirinha Digital</h1>
+  </div>
+
+  <div class="card-wrap">
+    <div class="card-scene" (click)="alternarLado()">
+      <div class="card-flip" [class.is-flipped]="mostrarVerso">
+        <div class="wallet-face wallet-front">
+          <div class="wallet-header">
+            <div class="mini-avatar">
+              <img [src]="fotoPerfilUsuario" alt="Foto da carteirinha">
+            </div>
+            <div class="mini-info">
+              <p class="wallet-name">{{ nomeUsuario }}</p>
+              <p>Data de Nascimento: {{ dtNascimentoUsuario }}</p>
+              <p>RG: {{ rgUsuario }}</p>
+              <p>Matrícula: {{ matriculaUsuario }}</p>
+            </div>
+          </div>
+          <div class="wallet-footer">
+            <div class="course-text">
+              <p>IESB EAD</p>
+              <p>{{ cursoUsuario }}</p>
+              <p>Graduação</p>
+            </div>
+            <div class="qr">
+              <img src="assets/https_www_iesb_br.png" alt="QR Code IESB">
+            </div>
+          </div>
+          <div class="wallet-bottom-note">
+            <p class="validade">Valido até dezembro - {{ anoAtual }}</p>
+            <p class="validacao">Consulte a validade em carteirinha.iesb.br : 08jKdv4Q</p>
+          </div>
+        </div>
+        <div class="wallet-face wallet-back">
+          <div class="back-top">
+            <div class="back-social">
+              <div class="social-row"><ion-icon name="globe-outline" aria-hidden="true"></ion-icon><span>iesb.br</span></div>
+              <div class="social-row"><ion-icon name="logo-facebook" aria-hidden="true"></ion-icon><span>fb.com/IESB</span></div>
+              <div class="social-row"><ion-icon name="logo-twitter" aria-hidden="true"></ion-icon><span>&#64;iesb_oficial</span></div>
+              <div class="social-row"><ion-icon name="logo-instagram" aria-hidden="true"></ion-icon><span>IESB_oficial</span></div>
+            </div>
+            <div class="back-validation">
+              <p>Este cartão é emitido pelo</p>
+              <p>Centro Universitário IESB e é destinado para</p>
+              <p>uso pessoal e intransferível de seu titular.</p>
+              <br>
+              <p class="validation-emphasis">Este cartão pode ser validado através</p>             
+              <p class="validation-emphasis">do portal carteirinha.iesb.br</p>
+              <p class="validation-emphasis">Código de validação:08jKdv4Q</p>
+            </div>
+          </div>
+          <p class="back-name">{{ nomeUsuario }}</p>
+          <div class="back-bottom">
+            <div class="barcode-area">
+              <svg #barcodeSvg class="barcode-svg"></svg>
+              <p>{{ matriculaUsuario }}</p>
+            </div>
+            <div class="qr back-qr">
+              <img src="assets/https_www_iesb_br.png" alt="QR Code IESB">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</ion-content>

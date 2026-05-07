@@ -1,27 +1,219 @@
-#container {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap');
 
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+.login-screen {
+  --background: linear-gradient(to bottom, #e82e3b 0%, #a31f2c 100%);
+  color: #ffffff;
+  font-family: 'Roboto', Arial, Helvetica, sans-serif;
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+.top-area {
+  height: 250px;
+  background: #ffffff;
+  border-bottom-left-radius: 100% 40%;
+  border-bottom-right-radius: 100% 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
+.logo-box {
+  display: flex;
+  align-items: center;
+  margin-top: 50px;
+}
 
-  color: #8c8c8c;
+.logo-box img {
+  width: 104px;
+  height: auto;
+}
 
+.form-area {
+  padding: 96px 22px 24px;
+}
+
+.form-area h1 {
   margin: 0;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.12;
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
 }
 
-#container a {
-  text-decoration: none;
+.subtitle {
+  margin: 8px 0 26px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.field-group {
+  margin-bottom: 18px;
+}
+
+.field-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.input-box {
+  height: 72px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #7a7a7a;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-box ion-icon {
+  font-size: 20px;
+  color: #d6203b;
+}
+
+.login-native-input {
+  border: 0;
+  outline: none;
+  background: #ffffff;
+  color: #222222;
+  width: 100%;
+  flex: 1;
+  font-size: 13px;
+  font-family: 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.login-native-input::placeholder {
+  color: #7a7a7a;
+  opacity: 1;
+}
+
+.login-native-input:-webkit-autofill,
+.login-native-input:-webkit-autofill:hover,
+.login-native-input:-webkit-autofill:focus,
+.login-native-input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  -webkit-text-fill-color: #222222 !important;
+}
+
+.input-box ion-icon:last-child {
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.options-row {
+  margin-top: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.check {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.check.active {
+  background: #ffffff;
+  border: 6px solid #d6203b;
+}
+
+.options-row a {
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: underline;
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.btn-enter {
+  margin-top: 22px;
+  width: 100%;
+  height: 80px;
+  border: 0;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #d6203b;
+  font-size: 16px;
+  font-weight: 800;
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.register-link {
+  display: block;
+  text-align: center;
+  margin-top: 22px;
+  color: #ffffff;
+  text-decoration: underline;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.version {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .top-area {
+    height: 220px;
+  }
+
+  .form-area {
+    padding: 78px 18px 20px;
+  }
+
+  .form-area h1 {
+    font-size: 24px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin: 6px 0 22px;
+  }
+
+  .field-group label {
+    font-size: 14px;
+  }
+
+  .input-box {
+    height: 56px;
+  }
+
+  .login-native-input {
+    font-size: 13px;
+  }
+
+  .options-row {
+    font-size: 12px;
+  }
+
+  .btn-enter {
+    height: 62px;
+    font-size: 16px;
+    margin-top: 16px;
+  }
+
+  .register-link {
+    font-size: 14px;
+    margin-top: 16px;
+  }
+
+  .version {
+    font-size: 12px;
+    margin-top: 6px;
+  }
 }

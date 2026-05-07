@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap');
+
+.reset-screen {
+  --background: linear-gradient(to bottom, #e82e3b 0%, #a31f2c 100%);
+  color: #ffffff;
+  font-family: 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.reset-wrap {
+  min-height: 100%;
+  padding: 26px 22px 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.back-link {
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.back-link ion-icon {
+  font-size: 30px;
+}
+
+.icon-area {
+  margin-top: 150px;
+  display: flex;
+  justify-content: center;
+}
+
+.icon-area ion-icon {
+  font-size: 78px;
+  color: #ffffff;
+}
+
+h1 {
+  margin: 24px 0 0;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.description {
+  margin: 10px auto 0;
+  max-width: 320px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.field-group {
+  margin-top: auto;
+}
+
+.field-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+.input-box {
+  height: 56px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #7a7a7a;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-box ion-icon {
+  font-size: 20px;
+  color: #d6203b;
+}
+
+.input-box ion-input {
+  --padding-top: 0;
+  --padding-bottom: 0;
+  --placeholder-color: #7a7a7a;
+  --placeholder-opacity: 1;
+  --highlight-color-focused: transparent;
+  --highlight-color-valid: transparent;
+  --highlight-color-invalid: transparent;
+  --border-color: transparent;
+  --border-width: 0;
+  flex: 1;
+  font-size: 13px;
+}
+
+.btn-send {
+  margin-top: 18px;
+  width: 100%;
+  height: 62px;
+  border: 0;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #d6203b;
+  font-size: 16px;
+  font-weight: 800;
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
+}

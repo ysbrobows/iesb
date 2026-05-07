@@ -1,0 +1,13 @@
+<ion-content [fullscreen]="true" class="notificacoes-screen">
+  <div class="top-bar">
+    <button type="button" class="back-btn" routerLink="/aluno-home" aria-label="Voltar">
+      <ion-icon name="arrow-back-outline" aria-hidden="true"></ion-icon>
+    </button>
+    <h1>{{ titulo }}</h1>
+  </div>
+
+  <div class="empty-state">
+    <p class="error-title">Erro:</p>
+    <p>Serviço indiponivel, tente novamente mais tarde</p>
+  </div>
+</ion-content>

@@ -1,0 +1,131 @@
+<ion-content [fullscreen]="true" class="aluno-home-screen">
+  <div class="menu-overlay" *ngIf="menuAberto" (click)="fecharMenu()">
+    <div class="side-menu" (click)="$event.stopPropagation()">
+      <div class="menu-items">
+        <button type="button" class="menu-item active" (click)="fecharMenu()"><ion-icon name="home-outline" aria-hidden="true"></ion-icon><span>Início</span></button>
+        <button type="button" class="menu-item" (click)="abrirTelaMenu('Agendar Prova')"><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon><span>Agendar Prova</span></button>
+        <button type="button" class="menu-item" (click)="abrirTelaMenu('Boletim e Frequência')"><ion-icon name="book-outline" aria-hidden="true"></ion-icon><span>Boletim e Frequência</span></button>
+        <button type="button" class="menu-item" (click)="abrirTelaMenu('Canal Direto')"><ion-icon name="chatbox-outline" aria-hidden="true"></ion-icon><span>Canal Direto</span></button>
+        <button type="button" class="menu-item" (click)="abrirCarteirinhaDigital()"><ion-icon name="id-card-outline" aria-hidden="true"></ion-icon><span>Carteirinha</span></button>
+        <button type="button" class="menu-item" (click)="abrirTelaMenu('Financeiro')"><ion-icon name="cash-outline" aria-hidden="true"></ion-icon><span>Financeiro</span></button>
+        <button type="button" class="menu-item" (click)="abrirTelaMenu('Histórico')"><ion-icon name="clipboard-outline" aria-hidden="true"></ion-icon><span>Histórico</span></button>
+        <button type="button" class="menu-item" (click)="abrirNotificacoes()"><ion-icon name="notifications-outline" aria-hidden="true"></ion-icon><span>Notificações</span></button>
+        <button type="button" class="menu-item" (click)="abrirTelaMenu('Trancamento')"><ion-icon name="lock-closed-outline" aria-hidden="true"></ion-icon><span>Trancamento</span></button>
+      </div>
+      <div class="menu-footer">
+        <button type="button" class="menu-item" (click)="sair()"><ion-icon name="log-out-outline" aria-hidden="true"></ion-icon><span>Sair</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="top-card">
+    <div class="user-row">
+      <div class="avatar">
+        <img [src]="fotoPerfilUsuario" alt="Foto de perfil">
+      </div>
+      <div class="user-info">
+        <h1>Olá, {{ nomeUsuario }}</h1>
+        <p>Estudante</p>
+      </div>
+      <div class="notify" (click)="abrirNotificacoes()">
+        <ion-icon name="notifications-outline" aria-hidden="true"></ion-icon>
+      </div>
+    </div>
+
+    <div class="info-grid">
+      <div>
+        <h3>Matrícula</h3>
+        <p class="highlight-value">{{ matriculaUsuario }}</p>
+        <h3>Situação</h3>
+        <p class="status"><ion-icon name="checkmark-circle-outline" aria-hidden="true"></ion-icon>Concluido</p>
+      </div>
+      <div class="right-column">
+        <h3>Curso</h3>
+        <p class="highlight-value">{{ cursoUsuario }}</p>
+        <h3>Currículo</h3>
+        <p class="highlight-value">{{ curriculo }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="home-scroll-body">
+  <div class="card-wallet" (click)="abrirCarteirinhaDigital()">
+    <div class="wallet-title">
+      <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+      <span>Carteirinha do Aluno</span>
+    </div>
+    <div class="wallet-body">
+      <div class="wallet-inner">
+        <div class="wallet-header">
+          <div class="mini-avatar">
+            <img [src]="fotoPerfilUsuario" alt="Foto da carteirinha">
+          </div>
+          <div class="mini-info">
+            <p class="wallet-name">{{ nomeUsuario }}</p>
+            <p>Data de Nascimento: {{ dtNascimentoUsuario }}</p>
+            <p>RG: {{ rgUsuario }}</p>
+            <p>Matrícula: {{ matriculaUsuario }}</p>
+          </div>
+        </div>
+        <div class="wallet-footer">
+          <div class="course-text">
+            <p>IESB EAD</p>
+            <p>{{ cursoUsuario }}</p>
+            <p>Graduação</p>
+          </div>
+          <div class="qr">
+            <img src="assets/https_www_iesb_br.png" alt="QR Code IESB">
+          </div>
+        </div>
+        <div class="wallet-bottom-note">
+          <p class="validade">Valido até dezembro - {{ anoAtual }}</p>
+          <p class="validacao">
+            Consulte a validade em carteirinha.iesb.br : 08jKdv4Q
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quick-actions">
+    <h2>Ações Rápidas</h2>
+    <div class="actions-grid">
+      <div class="action-card" (click)="abrirTelaMenu('Agendar Prova')">
+        <div class="icon-wrap"><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon></div>
+        <p>Agendar Prova</p>
+      </div>
+      <div class="action-card" (click)="abrirTelaMenu('Boletim e Frequência')">
+        <div class="icon-wrap"><ion-icon name="book-outline" aria-hidden="true"></ion-icon></div>
+        <p>Boletim e Frequência</p>
+      </div>
+      <div class="action-card" (click)="abrirTelaMenu('Histórico')">
+        <div class="icon-wrap"><ion-icon name="clipboard-outline" aria-hidden="true"></ion-icon></div>
+        <p>Histórico</p>
+      </div>
+      <div class="action-card" (click)="abrirTelaMenu('Trancamento')">
+        <div class="icon-wrap"><ion-icon name="lock-closed-outline" aria-hidden="true"></ion-icon></div>
+        <p>Trancamento</p>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <div class="bottom-nav">
+    <button type="button" class="active">
+      <ion-icon name="home-outline" aria-hidden="true"></ion-icon>
+      <span>Início</span>
+    </button>
+    <button type="button" (click)="abrirTelaMenu('Financeiro')">
+      <ion-icon name="cash-outline" aria-hidden="true"></ion-icon>
+      <span>Financeiro</span>
+    </button>
+    <button type="button" (click)="abrirTelaMenu('Canal Direto')">
+      <ion-icon name="chatbox-outline" aria-hidden="true"></ion-icon>
+      <span>Canal Direto</span>
+    </button>
+    <button type="button" (click)="abrirMenu()">
+      <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      <span>Menu</span>
+    </button>
+  </div>
+</ion-content>
